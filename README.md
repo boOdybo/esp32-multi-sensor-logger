@@ -7,3 +7,6 @@ Open "ESP32_Logger_v3_1_fixed/ESP32_Logger_v3_1_fixed.ino" using Arduino IDE wit
 
 ## Build verification
 PASS: Arduino CLI, ESP32 Arduino core 3.3.8, board FQBN esp32:esp32:esp32. Flash 1,011,606 bytes (77%); static RAM 48,580 bytes (14%). No hardware flashing or actual measurements. Sensor ROM placeholders must be configured before use.
+
+## Browser preview
+[Open the standalone preview source](docs/index.html). Offline display adapted from actual firmware dashboard CSS and 40 DS18B20 / nine environmental cards. No simulated or recorded readings; CSV and JSON actions disabled. No network or device connection.
