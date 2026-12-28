@@ -16,7 +16,7 @@ An ESP32 prototype for collecting environmental readings across multiple wired s
 The source organizes sensor input into addressed channels and presents values through SD-backed CSV and local browser endpoints. Invalid ROM placeholders need replacing with real sensor addresses.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Seven DS18B20 OneWire buses"]:::input
     B["DHT22 environmental channels"]:::input
     C["Sensor ROM mapping"]:::data
